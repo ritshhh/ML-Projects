@@ -1,0 +1,9 @@
+numpy
+nltk
+sentence-transformers
+openai
+dotenv
+rank_bm25
+pypdf
+docx
+yaml
