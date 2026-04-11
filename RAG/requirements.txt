@@ -2,6 +2,7 @@ numpy
 nltk
 sentence-transformers
 openai
+huggingface_hub
 dotenv
 rank_bm25
 pypdf

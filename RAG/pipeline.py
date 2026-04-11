@@ -2,7 +2,7 @@ import sys
 import logging
 logger = logging.getLogger(__name__)
 
-from utils.helpers import setup_logging,validate_config
+from utils.helpers import setup_logging,validate_config, get_config_path
 setup_logging()
 validate_config()
 
