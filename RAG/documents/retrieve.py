@@ -1,7 +1,8 @@
-
 import numpy as np
 import logging
 from rank_bm25 import BM25Okapi
+
+logger = logging.getLogger(__name__)
 
 def build_store(chunks: list[dict],embeddings):
     vector_store = []
@@ -78,7 +79,3 @@ def rerank(query: str,chunks: list[dict],top_k:int,model) -> list[dict]:
     results = [chunks[i] for i, j in top_matches] 
 
     return results
-    
-
-
-
